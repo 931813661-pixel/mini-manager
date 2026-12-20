@@ -1,0 +1,4 @@
+interface:
+  display_name: "Mini Manager"
+  short_description: "多对话分工、定时巡检、自动化验收和基于证据的项目进度汇报"
+  default_prompt: "使用 $mini-manager 管理当前项目，拆解目标、分配任务、定时复核并在每个 10% 进度节点汇报，直到完成验收。"
